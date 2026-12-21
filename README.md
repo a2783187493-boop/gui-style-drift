@@ -174,3 +174,4 @@ python scripts/analyze_zoom_policy_ssv2full.py
 - **[skydive-grounder](https://github.com/a2783187493-boop/skydive-grounder)** — the recipe behind the grounder
   evaluated here: UI-Venus-1.5-2B → 67.68% ScreenSpot-Pro full / 93.95% ScreenSpot-v2 full,
   and Solfan 0.8B gated zoom → 61.23% ScreenSpot-Pro full.
+- **[skydive-lite](https://github.com/a2783187493-boop/skydive-lite)** — the umbrella repo: the full open-source stack (8 repos, architecture, status).
