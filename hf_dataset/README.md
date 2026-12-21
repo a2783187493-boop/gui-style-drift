@@ -49,7 +49,7 @@ Variants identical to the original instruction were dropped; LLM-generation fail
 - A VLM faithfulness judge rates 80.7% of short paraphrases as still unambiguous to the target;
   ~73% of short-paraphrase errors occur on those faithful instructions.
 
-See the GitHub repo **`gui-style-drift`** for charts, analysis scripts and the "what didn't help"
+See the GitHub repo **[a2783187493-boop/gui-style-drift](https://github.com/a2783187493-boop/gui-style-drift)** for charts, analysis scripts and the "what didn't help"
 negative results (expansion / keep / keep_terse / wrapper / action phrasing / screenshot-aware and
 OCR enrichment / plain length control — all ≤ baseline).
 
