@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="360" viewBox="0 0 980 360" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<title>Faithfulness</title>
+<text x="24.0" y="28.0" font-size="17" text-anchor="start" font-weight="700" fill="#1a1a1a">Why do terse paraphrases hurt? Faithfulness judge on ScreenSpot-Pro short variants (n=550)</text>
+<text x="24.0" y="48.0" font-size="12" text-anchor="start" font-weight="normal" fill="#555">VLM judge: does the shortened instruction still unambiguously identify the ground-truth bbox? (kimi-k3.1-pro judge)</text>
+<text x="60.0" y="88.0" font-size="13" text-anchor="start" font-weight="600" fill="#1a1a1a">Faithful rate of the short instruction</text>
+<rect x="100.0" y="134.2" width="90.0" height="165.8" fill="#4C78A8" rx="2" />
+<text x="145.0" y="128.2" font-size="12" text-anchor="middle" font-weight="700" fill="#1a1a1a">92.1%</text>
+<text x="145.0" y="316.0" font-size="11" text-anchor="middle" font-weight="normal" fill="#1a1a1a">Solfan correct</text>
+<text x="145.0" y="329.0" font-size="11" text-anchor="middle" font-weight="normal" fill="#1a1a1a">(ok1=True)</text>
+<text x="145.0" y="342.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#777">n=229</text>
+<rect x="310.0" y="169.3" width="90.0" height="130.7" fill="#E45756" rx="2" />
+<text x="355.0" y="163.3" font-size="12" text-anchor="middle" font-weight="700" fill="#1a1a1a">72.6%</text>
+<text x="355.0" y="316.0" font-size="11" text-anchor="middle" font-weight="normal" fill="#1a1a1a">Solfan wrong</text>
+<text x="355.0" y="329.0" font-size="11" text-anchor="middle" font-weight="normal" fill="#1a1a1a">(ok1=False)</text>
+<text x="355.0" y="342.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#777">n=321</text>
+<text x="560.0" y="88.0" font-size="13" text-anchor="start" font-weight="600" fill="#1a1a1a">Solfan single-hit rate by judge label</text>
+<rect x="590.0" y="214.5" width="90.0" height="85.5" fill="#54A24B" rx="2" />
+<text x="635.0" y="208.5" font-size="12" text-anchor="middle" font-weight="700" fill="#1a1a1a">47.5%</text>
+<text x="635.0" y="316.0" font-size="11" text-anchor="middle" font-weight="normal" fill="#1a1a1a">faithful</text>
+<rect x="800.0" y="269.4" width="90.0" height="30.6" fill="#E45756" rx="2" />
+<text x="845.0" y="263.4" font-size="12" text-anchor="middle" font-weight="700" fill="#1a1a1a">17.0%</text>
+<text x="845.0" y="316.0" font-size="11" text-anchor="middle" font-weight="normal" fill="#1a1a1a">unfaithful</text>
+<text x="24.0" y="346.0" font-size="10" text-anchor="start" font-weight="normal" fill="#777">Source: short_fidelity_kimi-k3.1-pro.jsonl (600 sampled SS-Pro-full short variants; 550 parsed). ~73% of short-paraphrase errors occur on instructions still judged faithful.</text>
+</svg>

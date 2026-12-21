@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="420" viewBox="0 0 980 420" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<title>Zoom policy</title>
+<text x="24.0" y="28.0" font-size="17" text-anchor="start" font-weight="700" fill="#1a1a1a">Zoom gating is split-dependent: turn zoom off on mobile (and PointerBench sheets)</text>
+<text x="24.0" y="48.0" font-size="12" text-anchor="start" font-weight="normal" fill="#555">Zoom effect = gated - single accuracy (pp). Positive = zoom helps, negative = zoom hurts.</text>
+<text x="60.0" y="80.0" font-size="13" text-anchor="start" font-weight="600" fill="#1a1a1a">ScreenSpot-v2 full: zoom effect by split (pp)</text>
+<line x1="60.0" y1="226.0" x2="620.0" y2="226.0" stroke="#888" stroke-width="1"/>
+<text x="54.0" y="230.0" font-size="10" text-anchor="end" font-weight="normal" fill="#666">0</text>
+<text x="60.0" y="122.0" font-size="12" text-anchor="start" font-weight="600" fill="#1a1a1a">SSv2 desktop (334)</text>
+<rect x="340.0" y="130.0" width="36.0" height="16.0" fill="#4C78A8" rx="2" />
+<text x="380.0" y="142.0" font-size="10" text-anchor="start" font-weight="normal" fill="#333">+0.90 (orig)</text>
+<rect x="340.0" y="152.0" width="31.2" height="16.0" fill="#E45756" rx="2" />
+<text x="375.2" y="164.0" font-size="10" text-anchor="start" font-weight="normal" fill="#333">+0.78 (short)</text>
+<text x="60.0" y="208.7" font-size="12" text-anchor="start" font-weight="600" fill="#1a1a1a">SSv2 web</text>
+<rect x="340.0" y="216.7" width="45.6" height="16.0" fill="#4C78A8" rx="2" />
+<text x="389.6" y="228.7" font-size="10" text-anchor="start" font-weight="normal" fill="#333">+1.14 (orig)</text>
+<rect x="336.8" y="238.7" width="3.2" height="16.0" fill="#E45756" rx="2" />
+<text x="332.8" y="250.7" font-size="10" text-anchor="end" font-weight="normal" fill="#333">-0.08 (short)</text>
+<text x="60.0" y="295.3" font-size="12" text-anchor="start" font-weight="600" fill="#1a1a1a">SSv2 mobile</text>
+<rect x="268.0" y="303.3" width="72.0" height="16.0" fill="#4C78A8" rx="2" />
+<text x="264.0" y="315.3" font-size="10" text-anchor="end" font-weight="normal" fill="#333">-1.80 (orig)</text>
+<rect x="229.2" y="325.3" width="110.8" height="16.0" fill="#E45756" rx="2" />
+<text x="225.2" y="337.3" font-size="10" text-anchor="end" font-weight="normal" fill="#333">-2.77 (short)</text>
+<text x="660.0" y="80.0" font-size="13" text-anchor="start" font-weight="600" fill="#1a1a1a">PointerBench: zoom effect by subset (orig, pp)</text>
+<line x1="840.0" y1="96.0" x2="840.0" y2="356.0" stroke="#888" stroke-width="1"/>
+<rect x="840.0" y="120.0" width="215.6" height="24.0" fill="#4C78A8" rx="2" />
+<text x="660.0" y="136.0" font-size="11" text-anchor="start" font-weight="600" fill="#1a1a1a">PointerBench text</text>
+<text x="1059.6" y="136.0" font-size="11" text-anchor="start" font-weight="normal" fill="#333">+9.8</text>
+<rect x="840.0" y="206.7" width="105.6" height="24.0" fill="#4C78A8" rx="2" />
+<text x="660.0" y="222.7" font-size="11" text-anchor="start" font-weight="600" fill="#1a1a1a">PointerBench pro</text>
+<text x="949.6" y="222.7" font-size="11" text-anchor="start" font-weight="normal" fill="#333">+4.8</text>
+<rect x="694.8" y="293.3" width="145.2" height="24.0" fill="#E45756" rx="2" />
+<text x="660.0" y="309.3" font-size="11" text-anchor="start" font-weight="600" fill="#1a1a1a">PointerBench sheets</text>
+<text x="690.8" y="309.3" font-size="11" text-anchor="end" font-weight="normal" fill="#333">-6.6</text>
+<text x="24.0" y="406.0" font-size="10" text-anchor="start" font-weight="normal" fill="#777">SSv2 split numbers from style_drift_ssv2full_solfan.jsonl (orig n=1,272; short n=3,499). PointerBench from pointerbench_solfan.json (orig n=500/subset).</text>
+</svg>

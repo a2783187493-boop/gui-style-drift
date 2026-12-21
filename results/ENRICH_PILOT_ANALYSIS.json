@@ -1,0 +1,303 @@
+{
+ "baselines": {
+  "short_v0_desktop334": {
+   "n": 334,
+   "single": 0.9102,
+   "gated": 0.9162,
+   "zoomed_frac": 0.5778,
+   "n_err": 0
+  },
+  "orig_desktop334": {
+   "n": 334,
+   "single": 0.9551,
+   "gated": 0.9641,
+   "zoomed_frac": 0.5269,
+   "n_err": 0
+  },
+  "hf_vlm_action_desktop": {
+   "gated": 0.9611,
+   "note": "from STYLE_DRIFT report (HF VLM action, desktop)"
+  },
+  "hf_vlm_description_desktop": {
+   "gated": 0.9072
+  }
+ },
+ "arms": {
+  "armA_screenshot_enriched": {
+   "status": "ok",
+   "n_rows": 334,
+   "n_items": 334,
+   "n_pairs": 334,
+   "arm": {
+    "n": 334,
+    "single": 0.9162,
+    "gated": 0.9311,
+    "zoomed_frac": 0.506,
+    "n_err": 0
+   },
+   "paired_short": {
+    "n": 334,
+    "single": 0.9102,
+    "gated": 0.9162,
+    "zoomed_frac": 0.5778,
+    "n_err": 0
+   },
+   "delta_gated_pp": 1.5,
+   "ci_gated_pp": [
+    -1.8,
+    4.79
+   ],
+   "delta_single_pp": 0.6,
+   "ci_single_pp": [
+    -2.4,
+    3.89
+   ],
+   "recovery_frac": 0.3125,
+   "gap_orig_minus_short": 0.0479,
+   "by_ui_type": {
+    "icon": {
+     "n": 140,
+     "arm_gated": 0.8929,
+     "short_gated": 0.8714,
+     "delta_pp": 2.14,
+     "ci_pp": [
+      -4.29,
+      8.57
+     ]
+    },
+    "text": {
+     "n": 194,
+     "arm_gated": 0.9588,
+     "short_gated": 0.9485,
+     "delta_pp": 1.03,
+     "ci_pp": [
+      -2.06,
+      4.12
+     ]
+    }
+   },
+   "by_platform": {
+    "macos": {
+     "n": 147,
+     "arm_gated": 0.9252,
+     "short_gated": 0.898,
+     "delta_pp": 2.72,
+     "ci_pp": [
+      -2.72,
+      8.16
+     ]
+    },
+    "shop": {
+     "n": 28,
+     "arm_gated": 0.8214,
+     "short_gated": 0.7857,
+     "delta_pp": 3.57,
+     "ci_pp": [
+      -10.71,
+      17.86
+     ]
+    },
+    "windows": {
+     "n": 159,
+     "arm_gated": 0.956,
+     "short_gated": 0.956,
+     "delta_pp": 0.0,
+     "ci_pp": [
+      -3.77,
+      3.77
+     ]
+    }
+   },
+   "instr": {
+    "words_mean": 14.9,
+    "quote_pct": 71.9,
+    "cue_pct": 89.5
+   },
+   "verdict": "STOP-LOSS"
+  },
+  "armB_ocr_enriched": {
+   "status": "ok",
+   "n_rows": 334,
+   "n_items": 334,
+   "n_pairs": 334,
+   "arm": {
+    "n": 334,
+    "single": 0.8024,
+    "gated": 0.8084,
+    "zoomed_frac": 0.5299,
+    "n_err": 0
+   },
+   "paired_short": {
+    "n": 334,
+    "single": 0.9102,
+    "gated": 0.9162,
+    "zoomed_frac": 0.5778,
+    "n_err": 0
+   },
+   "delta_gated_pp": -10.78,
+   "ci_gated_pp": [
+    -15.27,
+    -6.29
+   ],
+   "delta_single_pp": -10.78,
+   "ci_single_pp": [
+    -15.27,
+    -6.29
+   ],
+   "recovery_frac": -2.25,
+   "gap_orig_minus_short": 0.0479,
+   "by_ui_type": {
+    "icon": {
+     "n": 140,
+     "arm_gated": 0.6643,
+     "short_gated": 0.8714,
+     "delta_pp": -20.71,
+     "ci_pp": [
+      -29.29,
+      -12.14
+     ]
+    },
+    "text": {
+     "n": 194,
+     "arm_gated": 0.9124,
+     "short_gated": 0.9485,
+     "delta_pp": -3.61,
+     "ci_pp": [
+      -7.73,
+      0.52
+     ]
+    }
+   },
+   "by_platform": {
+    "macos": {
+     "n": 147,
+     "arm_gated": 0.8435,
+     "short_gated": 0.898,
+     "delta_pp": -5.44,
+     "ci_pp": [
+      -12.24,
+      1.36
+     ]
+    },
+    "shop": {
+     "n": 28,
+     "arm_gated": 0.6429,
+     "short_gated": 0.7857,
+     "delta_pp": -14.29,
+     "ci_pp": [
+      -32.14,
+      3.57
+     ]
+    },
+    "windows": {
+     "n": 159,
+     "arm_gated": 0.805,
+     "short_gated": 0.956,
+     "delta_pp": -15.09,
+     "ci_pp": [
+      -21.38,
+      -9.43
+     ]
+    }
+   },
+   "instr": {
+    "words_mean": 13.9,
+    "quote_pct": 85.9,
+    "cue_pct": 93.1
+   },
+   "verdict": "STOP-LOSS"
+  },
+  "armC_vlm5070a_enriched": {
+   "status": "ok",
+   "n_rows": 334,
+   "n_items": 334,
+   "n_pairs": 334,
+   "arm": {
+    "n": 334,
+    "single": 0.9012,
+    "gated": 0.9102,
+    "zoomed_frac": 0.497,
+    "n_err": 0
+   },
+   "paired_short": {
+    "n": 334,
+    "single": 0.9102,
+    "gated": 0.9162,
+    "zoomed_frac": 0.5778,
+    "n_err": 0
+   },
+   "delta_gated_pp": -0.6,
+   "ci_gated_pp": [
+    -4.19,
+    2.99
+   ],
+   "delta_single_pp": -0.9,
+   "ci_single_pp": [
+    -4.19,
+    2.4
+   ],
+   "recovery_frac": -0.125,
+   "gap_orig_minus_short": 0.0479,
+   "by_ui_type": {
+    "icon": {
+     "n": 140,
+     "arm_gated": 0.9,
+     "short_gated": 0.8714,
+     "delta_pp": 2.86,
+     "ci_pp": [
+      -3.57,
+      9.29
+     ]
+    },
+    "text": {
+     "n": 194,
+     "arm_gated": 0.9175,
+     "short_gated": 0.9485,
+     "delta_pp": -3.09,
+     "ci_pp": [
+      -7.22,
+      1.03
+     ]
+    }
+   },
+   "by_platform": {
+    "macos": {
+     "n": 147,
+     "arm_gated": 0.9184,
+     "short_gated": 0.898,
+     "delta_pp": 2.04,
+     "ci_pp": [
+      -3.4,
+      6.8
+     ]
+    },
+    "shop": {
+     "n": 28,
+     "arm_gated": 0.8571,
+     "short_gated": 0.7857,
+     "delta_pp": 7.14,
+     "ci_pp": [
+      -7.14,
+      21.43
+     ]
+    },
+    "windows": {
+     "n": 159,
+     "arm_gated": 0.9119,
+     "short_gated": 0.956,
+     "delta_pp": -4.4,
+     "ci_pp": [
+      -9.43,
+      0.63
+     ]
+    }
+   },
+   "instr": {
+    "words_mean": 13.3,
+    "quote_pct": 70.4,
+    "cue_pct": 90.1
+   },
+   "verdict": "STOP-LOSS"
+  }
+ }
+}
