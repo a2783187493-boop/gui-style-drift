@@ -1,5 +1,8 @@
 # GUI Style Drift — instruction paraphrases break small GUI grounders
 
+[![HTML](https://img.shields.io/badge/Hugging%20Face-dataset-yellow)](https://huggingface.co/datasets/super236985/gui-style-drift)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 **A benchmark + dataset measuring what happens when GUI-grounding instructions are re-phrased.**
 We paraphrased the instructions of three popular GUI-grounding benchmarks into three styles
 (short/terse, mix/casual, long/verbose) and evaluated a deployed 0.8B GUI grounder
@@ -112,7 +115,7 @@ See [`NOTHING_HELPS.md`](NOTHING_HELPS.md).
 
 ## Dataset
 
-`hf_dataset/data/` (also on Hugging Face: **`<org>/gui-style-drift`**):
+`hf_dataset/data/` (also on Hugging Face: **[super236985/gui-style-drift](https://huggingface.co/datasets/super236985/gui-style-drift)**):
 
 | file | items | variants (short / mix / long) |
 |---|---:|---|
