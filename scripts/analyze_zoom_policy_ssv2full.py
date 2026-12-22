@@ -7,7 +7,7 @@ Outputs: style_drift/ZOOM_POLICY_SSV2FULL.md + zoom_policy_ssv2full.json
 import json, random
 from collections import defaultdict
 
-ROOT = "/Users/<user>/claude-code/scratch"
+ROOT = "~/claude-code/scratch"
 rows = [json.loads(l) for l in open(f"{ROOT}/style_drift/style_drift_ssv2full_solfan.jsonl", encoding="utf-8")]
 meta = json.load(open(f"{ROOT}/train_20261220/screenspot_full_v2.json", encoding="utf-8"))
 

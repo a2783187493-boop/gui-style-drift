@@ -8,7 +8,7 @@
 """
 import json, os, random, re, statistics
 
-ROOT = '/Users/<user>/claude-code/scratch'
+ROOT = '~/claude-code/scratch'
 rng = random.Random(20261221)
 
 def load(p):
